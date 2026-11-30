@@ -10,6 +10,24 @@ earlier ones further down this file.
 Entries reference the upstream chrono pull request or issue each change came
 from, as `chrono#NNNN`.
 
+## sad-chrono 0.5.3
+
+Maintenance release on the 0.5 line. The crate's source, public API, MSRV
+(Rust 1.85.0), dependency requirements, and serde/rkyv wire formats are
+unchanged from `0.5.2`; only the version number differs in the published
+crate. It records updates to the pinned CI actions.
+
+### CI
+
+* Bump `taiki-e/install-action` from 2.90.5 to 2.90.8 (#22). The tools it
+  installs stay pinned (`cargo-hack` 0.6.46, `cargo-llvm-cov` 0.9.1,
+  `cargo-semver-checks` 0.51.0).
+* Bump `EmbarkStudios/cargo-deny-action` from 2.1.2 to 2.1.3, which runs
+  cargo-deny 0.22.0 (#23). That release changes the default of
+  `advisories.unmaintained` from `all` to `workspace`, so `deny.toml` now sets
+  `unmaintained = "all"` to keep reporting unmaintained crates anywhere in the
+  dependency graph.
+
 ## sad-chrono 0.5.2
 
 Patch release on the 0.5 line. Public API, MSRV (Rust 1.85.0), and serde/rkyv
